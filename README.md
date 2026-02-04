@@ -1,6 +1,6 @@
 # 🚀 SaaS Landing Page - Dark
 
-### [**View Live Demo**](https://zenpage-dark.vercel.app/))
+### [**View Live Demo**](https://zenpage-dark.vercel.app/)
 
 A high-performance, visually stunning SaaS landing page built with **Next.js**, **Framer Motion**, and **Tailwind CSS**. This project focuses on high-conversion design, smooth user interactions, and a premium dark-mode aesthetic.
 
